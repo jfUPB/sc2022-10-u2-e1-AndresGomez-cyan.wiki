@@ -90,7 +90,7 @@ Se recorre el arreglo uno y se va almacenando cada valor en la variable v1.
 6).        
      
             if( v1 == arrIn2->pdata[j] ){
-Seba preguntando si el valor v1 = cualquier valor almacenado en el arreglo número 2. Sí eso sucede se verifica primero si el elemento encontrado se encuentra almacenado en el arreglo resultante. Esto último lo hace en las siguientes líneas de código:
+Se va preguntando si el valor v1 = cualquier valor almacenado en el arreglo número 2. Sí eso sucede se verifica primero si el elemento encontrado se encuentra almacenado en el arreglo resultante. Esto último lo hace en las siguientes líneas de código:
  
                 enc = 0;
                 for( int k = 0; k < arrOut->size && enc == 0; k++ ){
